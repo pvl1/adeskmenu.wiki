@@ -1,1 +1,1 @@
-![screenshot](https://imgur.com/a/l9xQq)Welcome to the adeskmenu wiki!
+![screenshot](https://i.imgur.com/pwsbkXC.png)Welcome to the adeskmenu wiki!
